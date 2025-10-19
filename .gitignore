@@ -1,0 +1,26 @@
+cat > .gitignore << 'EOF'
+# Entorno Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.ipynb_checkpoints/
+
+# Datos e imágenes locales (ajusta si quieres subir alguna)
+pet_images/
+uploaded_images/
+
+# Resultados (si quieres subirlos, comenta estas líneas)
+results/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+EOF
